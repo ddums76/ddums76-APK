@@ -16,6 +16,6 @@ Gaïa est un jeu d'aventure à la troisième personne, dans la tradition des gra
 • Un bouton Indice quand on est coincé.
 • Une sauvegarde automatique.
 
-Cette version de test va du réveil de Gabin jusqu'à la sortie des souterrains.
+Cette version de test réunit les quatre premiers chapitres, du réveil de Gabin jusqu'à la place de l'Étoile.
 
 Jeu en français, jouable hors ligne, sans publicité, sans achat et sans collecte de données.
